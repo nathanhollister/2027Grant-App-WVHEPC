@@ -4,6 +4,6 @@ Public-data planning dashboard for the 2027 planning cycle. The two existing pro
 
 Pages: Dashboard · Need evidence · Objectives & PE · Budget · Sources. Static site: publish from the default branch root with GitHub Pages. Data downloads are UTF-8 CSV; blank metrics are not verified. External sources and CSV previews open in new tabs and internal page navigation stays in the current tab.
 
-No participant records, confidential project documents, or institution-specific proposal strategy belong in this public repository. No analytics tracking has been added.
+No participant records, confidential project documents, or institution-specific proposal strategy belong in this public repository. WVHEPC-specific Statcounter tracking is included on every HTML page; preserve the project code when updating pages.
 
 Review date: December 29, 2026. Update the data register, citations, tables and dashboard together. Check the separate UBMS competition notice when released before relying on deadline, priorities, scoring or profile requirements.

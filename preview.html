@@ -7,4 +7,22 @@ const names=["awards.csv","county-context.csv","school-reference.csv","college-g
 function parseCSV(t){let rows=[],row=[],field="",quoted=false;for(let i=0;i<t.length;i++){let c=t[i];if(c==='"'){if(quoted&&t[i+1]==='"'){field+='"';i++}else quoted=!quoted}else if(!quoted&&c===','){row.push(field);field=""}else if(!quoted&&(c==='\n'||c==='\r')){if(c==='\r'&&t[i+1]==='\n')i++;row.push(field);rows.push(row);row=[];field=""}else field+=c}if(field.length||row.length){row.push(field);rows.push(row)}return rows}
 async function load(){let f=sel.value;if(!names.includes(f))return;download.href="data/"+f;download.download=f;msg.textContent="Loading "+f+"…";result.replaceChildren();try{const r=await fetch("data/"+f);if(!r.ok)throw Error("Unavailable");const rows=parseCSV(await r.text());const table=document.createElement("table"),cap=document.createElement("caption");cap.textContent=f;table.append(cap);const thead=document.createElement("thead"),tbody=document.createElement("tbody");rows.forEach((row,i)=>{let tr=document.createElement("tr");row.forEach((val,j)=>{const cell=document.createElement(i===0||j===0?"th":"td");if(i===0)cell.scope="col";else if(j===0)cell.scope="row";if(/^https:\/\//.test(val)){const link=document.createElement("a");link.href=val;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Source ↗";link.setAttribute("aria-describedby","new-tab-note");cell.append(link)}else cell.textContent=val;tr.append(cell)});(i===0?thead:tbody).append(tr)});table.append(thead,tbody);result.append(table);msg.textContent=(rows.length-1)+" rows. Blank values are not verified or intentionally unfilled."}catch(e){msg.textContent="Table preview unavailable. Use Download CSV."}}
 let initial=new URLSearchParams(location.search).get("file");if(names.includes(initial))sel.value=initial;sel.addEventListener("change",load);load();
-</script></main><footer><div>Independent planning resource for WVHEPC's two UBMS projects. Not an official WVHEPC or U.S. Department of Education publication. <a href="https://www.wvhepc.edu/wvupwardbound/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Program website</a> · <a href="https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-math-and-science-program-84047m" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Federal UBMS program</a></div></footer><span class="sr-only" id="new-tab-note">Opens in a new tab</span></body></html>
+</script></main><footer><div>Independent planning resource for WVHEPC's two UBMS projects. <a href="https://www.wvhepc.edu/wvupwardbound/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Program website</a> · <a href="https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-math-and-science-program-84047m" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Federal UBMS program</a> · <a href="https://statcounter.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Statcounter</a></div></footer><span class="sr-only" id="new-tab-note">Opens in a new tab</span>
+<!-- Default Statcounter code for 2027 WVHEPC 2027 Grant App
+https://nathanhollister.github.io/2027Grant-App-WVHEPC -->
+<script type="text/javascript">
+var sc_project=13384254;
+var sc_invisible=1;
+var sc_security="ae08ebe5";
+</script>
+<script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script>
+<noscript><div class="statcounter"><a title="Web Analytics"
+href="https://statcounter.com/" target="_blank" rel="noopener noreferrer"><img
+class="statcounter"
+src="https://c.statcounter.com/13384254/0/ae08ebe5/1/"
+alt="Web Analytics"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
+</body></html>
