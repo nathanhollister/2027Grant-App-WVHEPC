@@ -7,3 +7,5 @@ Pages: Dashboard · Need evidence · Objectives & PE · Budget · Sources. Stati
 No participant records, confidential project documents, or institution-specific proposal strategy belong in this public repository. WVHEPC-specific Statcounter tracking is included on every HTML page; preserve the project code when updating pages.
 
 Review date: December 29, 2026. Update the data register, citations, tables and dashboard together. Check the separate UBMS competition notice when released before relying on deadline, priorities, scoring or profile requirements.
+
+Expanded December 29, 2026: grouped UBMS selection criteria, 62 source entries, county and school need datasets, assessment and course data, district outcomes, current college-going and a drafting checklist. Secondary transcriptions are marked with primary verification links. School-specific current attendance/dropout, counselor FTE, STEM interest/capacity, grant records and award-to-school mapping require confirmation.
