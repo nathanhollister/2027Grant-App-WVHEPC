@@ -1,0 +1,420 @@
+﻿Site,Live page,Table,Data row,Column,Record (restored names where needed),Column heading,Published content or excerpt,Comparison value,Basis,Disposition
+WVHEPC,budget.html,1,1,2,Weir High School · P047M220430,FY 2025 funded places,60,60,Local historical funded participant count,local
+WVHEPC,budget.html,1,1,3,Weir High School · P047M220430,FY 2025 award,"$299,038",299038,USAspending modification 4,primary
+WVHEPC,budget.html,1,1,4,Weir High School · P047M220430,FY 2025 per place,"$4,983.97",4983.97,Award per historical participant,calculated
+WVHEPC,budget.html,1,1,5,Weir High School · P047M220430,"Aug. 13, 2026 continuation obligation","$299,038",299038,USAspending modification 5,primary
+WVHEPC,budget.html,1,2,2,John Marshall High School · P047M220431,FY 2025 funded places,60,60,Local historical funded participant count,local
+WVHEPC,budget.html,1,2,3,John Marshall High School · P047M220431,FY 2025 award,"$299,038",299038,USAspending modification 4,primary
+WVHEPC,budget.html,1,2,4,John Marshall High School · P047M220431,FY 2025 per place,"$4,983.97",4983.97,Award per historical participant,calculated
+WVHEPC,budget.html,1,2,5,John Marshall High School · P047M220431,"Aug. 13, 2026 continuation obligation","$214,311",214311,USAspending modification 5,primary
+WVHEPC,budget.html,1,3,2,Combined,FY 2025 funded places,120,120,Local historical funded participant count,local
+WVHEPC,budget.html,1,3,3,Combined,FY 2025 award,"$598,076",598076,USAspending modification 4,primary
+WVHEPC,budget.html,1,3,4,Combined,FY 2025 per place,"$4,983.97",4983.97,Award per historical participant,calculated
+WVHEPC,budget.html,1,3,5,Combined,"Aug. 13, 2026 continuation obligation","$513,349",513349,USAspending modification 5,primary
+WVHEPC,census.html,1,1,2,Marshall,Median family income,"$72,468",72468,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,1,3,Marshall,Median household income,"$59,169",59169,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,1,4,Marshall,Families in poverty,"1,148",1148,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,1,5,Marshall,Family poverty rate,13.5%,13.5,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,2,2,Hancock,Median family income,"$81,598",81598,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,2,3,Hancock,Median household income,"$61,466",61466,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,2,4,Hancock,Families in poverty,811,811,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,2,5,Hancock,Family poverty rate,10.6%,10.6,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,3,2,West Virginia,Median family income,"$77,710",77710,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,3,3,West Virginia,Median household income,"$59,608",59608,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,3,4,West Virginia,Families in poverty,"54,881",54881,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,3,5,West Virginia,Family poverty rate,12.0%,12.0,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,4,2,United States,Median family income,"$99,999",99999,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,4,3,United States,Median household income,"$80,734",80734,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,4,4,United States,Families in poverty,"7,273,175",7273175,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,1,4,5,United States,Family poverty rate,8.8%,8.8,"ACS B19113, B19013, B17010",primary
+WVHEPC,census.html,2,1,2,Marshall,High school or higher,92.5%,92.5,ACS B15003,primary
+WVHEPC,census.html,2,1,3,Marshall,Below high school,7.5%,7.5,ACS B15003,primary
+WVHEPC,census.html,2,1,4,Marshall,Bachelor’s degree or higher,20.5%,20.5,ACS B15003,primary
+WVHEPC,census.html,2,2,2,Hancock,High school or higher,90.9%,90.9,ACS B15003,primary
+WVHEPC,census.html,2,2,3,Hancock,Below high school,9.1%,9.1,ACS B15003,primary
+WVHEPC,census.html,2,2,4,Hancock,Bachelor’s degree or higher,19.9%,19.9,ACS B15003,primary
+WVHEPC,census.html,2,3,2,West Virginia,High school or higher,89.3%,89.3,ACS B15003,primary
+WVHEPC,census.html,2,3,3,West Virginia,Below high school,10.7%,10.7,ACS B15003,primary
+WVHEPC,census.html,2,3,4,West Virginia,Bachelor’s degree or higher,24.1%,24.1,ACS B15003,primary
+WVHEPC,census.html,2,4,2,United States,High school or higher,89.6%,89.6,ACS B15003,primary
+WVHEPC,census.html,2,4,3,United States,Below high school,10.4%,10.4,ACS B15003,primary
+WVHEPC,census.html,2,4,4,United States,Bachelor’s degree or higher,35.7%,35.7,ACS B15003,primary
+WVHEPC,census.html,3,1,2,Marshall,2025 in poverty / total,"496 / 4,021","496, 4021",Census SAIPE 2025,primary
+WVHEPC,census.html,3,1,3,Marshall,2025 rate,12.34%,12.34,Census SAIPE 2025,primary
+WVHEPC,census.html,3,1,4,Marshall,2024 in poverty / total,"990 / 4,077","990, 4077",Census SAIPE 2024,primary
+WVHEPC,census.html,3,1,5,Marshall,2024 rate,24.28%,24.28,Census SAIPE 2024,primary
+WVHEPC,census.html,3,2,2,Hancock,2025 in poverty / total,"581 / 3,665","581, 3665",Census SAIPE 2025,primary
+WVHEPC,census.html,3,2,3,Hancock,2025 rate,15.85%,15.85,Census SAIPE 2025,primary
+WVHEPC,census.html,3,2,4,Hancock,2024 in poverty / total,"801 / 3,821","801, 3821",Census SAIPE 2024,primary
+WVHEPC,census.html,3,2,5,Hancock,2024 rate,20.96%,20.96,Census SAIPE 2024,primary
+WVHEPC,census.html,3,3,2,Two districts,2025 in poverty / total,"1,077 / 7,686","1077, 7686",Census SAIPE 2025,primary
+WVHEPC,census.html,3,3,3,Two districts,2025 rate,14.01%,14.01,Census SAIPE 2025,primary
+WVHEPC,census.html,3,3,4,Two districts,2024 in poverty / total,"1,791 / 7,898","1791, 7898",Census SAIPE 2024,primary
+WVHEPC,census.html,3,3,5,Two districts,2024 rate,22.68%,22.68,Census SAIPE 2024,primary
+WVHEPC,census.html,3,4,2,WV (55 districts),2025 in poverty / total,"43,394 / 258,608","43394, 258608",Census SAIPE 2025,primary
+WVHEPC,census.html,3,4,3,WV (55 districts),2025 rate,16.78%,16.78,Census SAIPE 2025,primary
+WVHEPC,census.html,3,4,4,WV (55 districts),2024 in poverty / total,"49,459 / 262,244","49459, 262244",Census SAIPE 2024,primary
+WVHEPC,census.html,3,4,5,WV (55 districts),2024 rate,18.86%,18.86,Census SAIPE 2024,primary
+WVHEPC,census.html,4,1,2,Marshall,Median household income,"$59,169",59169,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,1,3,Marshall,With a computer,89.6%,89.6,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,1,4,Marshall,With broadband,85.7%,85.7,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,2,2,Hancock,Median household income,"$61,466",61466,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,2,3,Hancock,With a computer,91.6%,91.6,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,2,4,Hancock,With broadband,87.7%,87.7,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,3,2,West Virginia,Median household income,"$59,608",59608,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,3,3,West Virginia,With a computer,91.2%,91.2,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,3,4,West Virginia,With broadband,86.1%,86.1,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,4,2,United States,Median household income,"$80,734",80734,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,4,3,United States,With a computer,95.5%,95.5,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,census.html,4,4,4,United States,With broadband,91.0%,91.0,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+WVHEPC,data.html,1,1,2,A(i),Evidence in this resource,"Grade 11 math and science performance, two years, WV reference",,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,2,1,2,John Marshall High School,Year,2024–25,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,2,1,3,John Marshall High School,Math,19.75%,19.75,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,1,4,John Marshall High School,Science,30.67%,30.67,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,1,5,John Marshall High School,Tested per subject,238,238,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,2,2,John Marshall High School,Year,2025–26,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,2,2,3,John Marshall High School,Math,27.43%,27.43,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,2,4,John Marshall High School,Science,35.40%,35.40,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,2,5,John Marshall High School,Tested per subject,226,226,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,3,2,Weir High School,Year,2024–25,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,2,3,3,Weir High School,Math,22.56%,22.56,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,3,4,Weir High School,Science,25.56%,25.56,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,3,5,Weir High School,Tested per subject,133,133,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,4,2,Weir High School,Year,2025–26,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,2,4,3,Weir High School,Math,19.12%,19.12,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,4,4,Weir High School,Science,19.85%,19.85,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,4,5,Weir High School,Tested per subject,136,136,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,5,2,West Virginia,Year,2024–25,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,2,5,3,West Virginia,Math,20.25%,20.25,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,5,4,West Virginia,Science,27.76%,27.76,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,6,2,West Virginia,Year,2025–26,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,2,6,3,West Virginia,Math,20.61%,20.61,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,2,6,4,West Virginia,Science,23.61%,23.61,WVDE Grade 11 workbooks,primary
+WVHEPC,data.html,3,1,2,John Marshall,AP students,135,135,Federal CRDC 2023–24,primary
+WVHEPC,data.html,3,1,3,John Marshall,AP courses,20,20,Federal CRDC 2023–24,primary
+WVHEPC,data.html,3,1,4,John Marshall,Dual enrollment students,160,160,Federal CRDC 2023–24,primary
+WVHEPC,data.html,3,1,5,John Marshall,Source,S30 DistrictFacts — John Marshall school record · S32 Civil Rights Data Collection public-use file,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,3,2,2,Weir,AP students,48,48,Federal CRDC 2023–24,primary
+WVHEPC,data.html,3,2,3,Weir,AP courses,8,8,Federal CRDC 2023–24,primary
+WVHEPC,data.html,3,2,4,Weir,Dual enrollment students,112,112,Federal CRDC 2023–24,primary
+WVHEPC,data.html,3,2,5,Weir,Source,S31 DistrictFacts — Weir school record · S32 Civil Rights Data Collection public-use file,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,4,1,2,Marshall County,Population,"29,159",29159,Census SAIPE 2025,primary
+WVHEPC,data.html,4,1,3,Marshall County,Ages 5–17,"4,021",4021,Census SAIPE 2025,primary
+WVHEPC,data.html,4,1,4,Marshall County,Ages 5–17 in poverty,496,496,Census SAIPE 2025,primary
+WVHEPC,data.html,4,1,5,Marshall County,Poverty rate,12.34%,12.34,Census SAIPE 2025,primary
+WVHEPC,data.html,4,2,2,Hancock County,Population,"27,729",27729,Census SAIPE 2025,primary
+WVHEPC,data.html,4,2,3,Hancock County,Ages 5–17,"3,665",3665,Census SAIPE 2025,primary
+WVHEPC,data.html,4,2,4,Hancock County,Ages 5–17 in poverty,581,581,Census SAIPE 2025,primary
+WVHEPC,data.html,4,2,5,Hancock County,Poverty rate,15.85%,15.85,Census SAIPE 2025,primary
+WVHEPC,data.html,4,3,2,West Virginia,Population,"1,766,147",1766147,Census SAIPE 2025,primary
+WVHEPC,data.html,4,3,3,West Virginia,Ages 5–17,"258,608",258608,Census SAIPE 2025,primary
+WVHEPC,data.html,4,3,4,West Virginia,Ages 5–17 in poverty,"43,394",43394,Census SAIPE 2025,primary
+WVHEPC,data.html,4,3,5,West Virginia,Poverty rate,16.78%,16.78,Census SAIPE 2025,primary
+WVHEPC,data.html,4,4,2,Two districts combined,Population,"56,888",56888,Census SAIPE 2025,primary
+WVHEPC,data.html,4,4,3,Two districts combined,Ages 5–17,"7,686",7686,Census SAIPE 2025,primary
+WVHEPC,data.html,4,4,4,Two districts combined,Ages 5–17 in poverty,"1,077",1077,Census SAIPE 2025,primary
+WVHEPC,data.html,4,4,5,Two districts combined,Poverty rate,14.01%,14.01,Census SAIPE 2025,primary
+WVHEPC,data.html,5,1,2,Marshall County,Household median,"$59,169",59169,Census ACS 2020–24,primary
+WVHEPC,data.html,5,1,3,Marshall County,Family median,"$72,468",72468,Census ACS 2020–24,primary
+WVHEPC,data.html,5,1,4,Marshall County,Bachelor's+ age 25+,20.5%,20.5,Census ACS 2020–24,primary
+WVHEPC,data.html,5,1,5,Marshall County,HS+ age 25+,92.5%,92.5,Census ACS 2020–24,primary
+WVHEPC,data.html,5,1,6,Marshall County,Broadband households,85.7%,85.7,Census ACS 2020–24,primary
+WVHEPC,data.html,5,1,7,Marshall County,Computer households,89.6%,89.6,Census ACS 2020–24,primary
+WVHEPC,data.html,5,2,2,Hancock County,Household median,"$61,466",61466,Census ACS 2020–24,primary
+WVHEPC,data.html,5,2,3,Hancock County,Family median,"$81,598",81598,Census ACS 2020–24,primary
+WVHEPC,data.html,5,2,4,Hancock County,Bachelor's+ age 25+,19.9%,19.9,Census ACS 2020–24,primary
+WVHEPC,data.html,5,2,5,Hancock County,HS+ age 25+,90.9%,90.9,Census ACS 2020–24,primary
+WVHEPC,data.html,5,2,6,Hancock County,Broadband households,87.7%,87.7,Census ACS 2020–24,primary
+WVHEPC,data.html,5,2,7,Hancock County,Computer households,91.6%,91.6,Census ACS 2020–24,primary
+WVHEPC,data.html,5,3,2,West Virginia,Household median,"$59,608",59608,Census ACS 2020–24,primary
+WVHEPC,data.html,5,3,3,West Virginia,Family median,"$77,710",77710,Census ACS 2020–24,primary
+WVHEPC,data.html,5,3,4,West Virginia,Bachelor's+ age 25+,24.1%,24.1,Census ACS 2020–24,primary
+WVHEPC,data.html,5,3,5,West Virginia,HS+ age 25+,89.3%,89.3,Census ACS 2020–24,primary
+WVHEPC,data.html,5,3,6,West Virginia,Broadband households,86.1%,86.1,Census ACS 2020–24,primary
+WVHEPC,data.html,5,3,7,West Virginia,Computer households,91.2%,91.2,Census ACS 2020–24,primary
+WVHEPC,data.html,6,1,2,John Marshall High School,Identified students,421,421,"Local CEP extract, verify source year",local
+WVHEPC,data.html,6,1,3,John Marshall High School,Report enrollment,1029,1029,"Local CEP extract, verify source year",local
+WVHEPC,data.html,6,1,4,John Marshall High School,Identified pct,40.91%,40.91,Identified divided by enrollment,calculated
+WVHEPC,data.html,6,1,5,John Marshall High School,Source,S39 John Marshall · 2025–26 CEP extract,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,6,2,2,Weir High School,Identified students,198,198,"Local CEP extract, verify source year",local
+WVHEPC,data.html,6,2,3,Weir High School,Report enrollment,582,582,"Local CEP extract, verify source year",local
+WVHEPC,data.html,6,2,4,Weir High School,Identified pct,34.02%,34.02,Identified divided by enrollment,calculated
+WVHEPC,data.html,6,2,5,Weir High School,Source,S40 Weir · 2025–26 CEP extract,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,7,1,3,John Marshall High School,WV district / school,048 / 502,"048, 502",NCES CCD school codes and 2024–25 totals,primary
+WVHEPC,data.html,7,1,4,John Marshall High School,NCES ID,540075000594,540075000594,NCES CCD school codes and 2024–25 totals,primary
+WVHEPC,data.html,7,1,5,John Marshall High School,NCES SY25 enrollment,"1,048",1048,NCES CCD school codes and 2024–25 totals,primary
+WVHEPC,data.html,7,1,6,John Marshall High School,WVDE 2025–26 enrollment,"1,022",1022,WVDE enrollment,primary
+WVHEPC,data.html,7,1,7,John Marshall High School,2025–26 directly certified,"434 / 1,054 (41.17%)","434, 1054, 41.17","WVDE Percent Needy, sheet 2",primary
+WVHEPC,data.html,7,2,3,Weir High School,WV district / school,029 / 502,"029, 502",NCES CCD school codes and 2024–25 totals,primary
+WVHEPC,data.html,7,2,4,Weir High School,NCES ID,540045000269,540045000269,NCES CCD school codes and 2024–25 totals,primary
+WVHEPC,data.html,7,2,5,Weir High School,NCES SY25 enrollment,583,583,NCES CCD school codes and 2024–25 totals,primary
+WVHEPC,data.html,7,2,6,Weir High School,WVDE 2025–26 enrollment,590,590,WVDE enrollment,primary
+WVHEPC,data.html,7,2,7,Weir High School,2025–26 directly certified,248 / 590 (42.03%),"248, 590, 42.03","WVDE Percent Needy, sheet 2",primary
+WVHEPC,data.html,8,1,2,John Marshall,2024–25,91.35%,91.35,WVDE attendance and enrollment,primary
+WVHEPC,data.html,8,1,3,John Marshall,2025–26,92.92%,92.92,WVDE attendance and enrollment,primary
+WVHEPC,data.html,8,1,4,John Marshall,Change (points),+1.57,1.57,WVDE attendance and enrollment,primary
+WVHEPC,data.html,8,1,5,John Marshall,"Grades 9–12, 2025–26","1,022",1022,WVDE attendance and enrollment,primary
+WVHEPC,data.html,8,2,2,Weir,2024–25,95.44%,95.44,WVDE attendance and enrollment,primary
+WVHEPC,data.html,8,2,3,Weir,2025–26,95.21%,95.21,WVDE attendance and enrollment,primary
+WVHEPC,data.html,8,2,4,Weir,Change (points),-0.23,-0.23,WVDE attendance and enrollment,primary
+WVHEPC,data.html,8,2,5,Weir,"Grades 9–12, 2025–26",590,590,WVDE attendance and enrollment,primary
+WVHEPC,data.html,9,1,2,Marshall,"2024–25 dropout, grades 7–12",0.50%,0.50,"District-verification CSV, interactive ZoomWV",local
+WVHEPC,data.html,9,1,3,Marshall,2025–26 enrollment¹,"3,992",3992,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,1,4,Marshall,2025–26 counselor FTE,14,14,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,1,5,Marshall,Students per FTE,285.14,285.14,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,2,2,Hancock,"2024–25 dropout, grades 7–12",0.30%,0.30,"District-verification CSV, interactive ZoomWV",local
+WVHEPC,data.html,9,2,3,Hancock,2025–26 enrollment¹,"3,275",3275,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,2,4,Hancock,2025–26 counselor FTE,7,7,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,2,5,Hancock,Students per FTE,467.86,467.86,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,3,2,West Virginia,"2024–25 dropout, grades 7–12",0.60%,0.60,"District-verification CSV, interactive ZoomWV",local
+WVHEPC,data.html,9,3,3,West Virginia,2025–26 enrollment¹,"230,714",230714,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,3,4,West Virginia,2025–26 counselor FTE,768.9,768.9,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,9,3,5,West Virginia,Students per FTE,300.06,300.06,WVDE 2025–26 counselor workbook,primary
+WVHEPC,data.html,10,1,2,Marshall,Annual dropout grades 7–12,0.5%,0.5,"District outcomes, interactive ZoomWV",local
+WVHEPC,data.html,10,1,3,Marshall,Low SES dropout,1.8%,1.8,"District outcomes, interactive ZoomWV",local
+WVHEPC,data.html,10,1,4,Marshall,4-year graduation,98.22%,98.22,WVDE graduation,primary
+WVHEPC,data.html,10,1,5,Marshall,Low SES graduation,98.52%,98.52,WVDE graduation,primary
+WVHEPC,data.html,10,2,2,Hancock,Annual dropout grades 7–12,0.3%,0.3,"District outcomes, interactive ZoomWV",local
+WVHEPC,data.html,10,2,3,Hancock,Low SES dropout,1.1%,1.1,"District outcomes, interactive ZoomWV",local
+WVHEPC,data.html,10,2,4,Hancock,4-year graduation,97.95%,97.95,WVDE graduation,primary
+WVHEPC,data.html,10,2,5,Hancock,Low SES graduation,96.81%,96.81,WVDE graduation,primary
+WVHEPC,data.html,10,3,2,West Virginia,Annual dropout grades 7–12,0.6%,0.6,"District outcomes, interactive ZoomWV",local
+WVHEPC,data.html,10,3,3,West Virginia,Low SES dropout,3.10%,3.10,"District outcomes, interactive ZoomWV",local
+WVHEPC,data.html,10,3,4,West Virginia,4-year graduation,92.80%,92.8,WVDE graduation,primary
+WVHEPC,data.html,10,3,5,West Virginia,Low SES graduation,88.72%,88.72,WVDE graduation,primary
+WVHEPC,data.html,11,1,2,John Marshall High School,2022–23,95.85%,95.85,"School need CSV, prior-year graduation",local
+WVHEPC,data.html,11,1,3,John Marshall High School,2023–24,95.70%,95.7,"School need CSV, prior-year graduation",local
+WVHEPC,data.html,11,1,4,John Marshall High School,2024–25,97.93%,97.93,WVDE graduation,primary
+WVHEPC,data.html,11,1,5,John Marshall High School,2024–25 low SES,98.28%,98.28,WVDE graduation,primary
+WVHEPC,data.html,11,2,2,Weir High School,2022–23,95.76%,95.76,"School need CSV, prior-year graduation",local
+WVHEPC,data.html,11,2,3,Weir High School,2023–24,95.10%,95.1,"School need CSV, prior-year graduation",local
+WVHEPC,data.html,11,2,4,Weir High School,2024–25,98.36%,98.36,WVDE graduation,primary
+WVHEPC,data.html,11,2,5,Weir High School,2024–25 low SES,97.78%,97.78,WVDE graduation,primary
+WVHEPC,data.html,12,1,2,John Marshall,Students chronically absent,423,423,ED Data Express SY 2022–23 DG814 school and DG814PCT district/state,primary
+WVHEPC,data.html,12,1,3,John Marshall,District rate,35.7%,35.7,ED Data Express SY 2022–23 DG814 school and DG814PCT district/state,primary
+WVHEPC,data.html,12,1,4,John Marshall,WV rate,33.8%,33.8,ED Data Express SY 2022–23 DG814 school and DG814PCT district/state,primary
+WVHEPC,data.html,12,2,2,Weir,Students chronically absent,102,102,ED Data Express SY 2022–23 DG814 school and DG814PCT district/state,primary
+WVHEPC,data.html,12,2,3,Weir,District rate,26.4%,26.4,ED Data Express SY 2022–23 DG814 school and DG814PCT district/state,primary
+WVHEPC,data.html,12,2,4,Weir,WV rate,33.8%,33.8,ED Data Express SY 2022–23 DG814 school and DG814PCT district/state,primary
+WVHEPC,data.html,13,1,2,John Marshall High School,2023,49.8%,49.8,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,1,3,John Marshall High School,2024,43.9%,43.9,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,1,4,John Marshall High School,2025,44.3%,44.3,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,1,5,John Marshall High School,2025 relative to WV,−2.7 pp,-2.7,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,2,2,Weir High School,2023,50.6%,50.6,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,2,3,Weir High School,2024,46.1%,46.1,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,2,4,Weir High School,2025,55.4%,55.4,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,2,5,Weir High School,2025 relative to WV,'+8.4 pp,8.4,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,3,2,West Virginia,2023,47.4%,47.4,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,3,3,West Virginia,2024,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,13,3,4,West Virginia,2025,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+WVHEPC,data.html,14,1,2,John Marshall,2019,47%,47,"WVHEPC 2019–23 booklet, PDF page 113",primary
+WVHEPC,data.html,14,1,3,John Marshall,2020,43%,43,"WVHEPC 2019–23 booklet, PDF page 113",primary
+WVHEPC,data.html,14,1,4,John Marshall,2021,47%,47,"WVHEPC 2019–23 booklet, PDF page 113",primary
+WVHEPC,data.html,14,1,5,John Marshall,2022,45%,45,"WVHEPC 2019–23 booklet, PDF page 113",primary
+WVHEPC,data.html,14,1,6,John Marshall,2023,50%,50,"WVHEPC 2019–23 booklet, PDF page 113",primary
+WVHEPC,data.html,14,2,2,Weir,2019,51%,51,"WVHEPC 2019–23 booklet, PDF page 55",primary
+WVHEPC,data.html,14,2,3,Weir,2020,53%,53,"WVHEPC 2019–23 booklet, PDF page 55",primary
+WVHEPC,data.html,14,2,4,Weir,2021,42%,42,"WVHEPC 2019–23 booklet, PDF page 55",primary
+WVHEPC,data.html,14,2,5,Weir,2022,40%,40,"WVHEPC 2019–23 booklet, PDF page 55",primary
+WVHEPC,data.html,14,2,6,Weir,2023,51%,51,"WVHEPC 2019–23 booklet, PDF page 55",primary
+WVHEPC,data.html,15,1,2,Marshall,Enrollment,"4,098",4098,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,1,3,Marshall,Total FTE,14,14.00,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,1,4,Marshall,HS position FTE,4.4,4.40,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,1,5,Marshall,Combined FTE,1,1.00,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,1,6,Marshall,Students per counselor,292.71,292.71,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,2,2,Hancock,Enrollment,"3,311",3311,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,2,3,Hancock,Total FTE,7,7.00,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,2,4,Hancock,HS position FTE,3,3.00,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,2,5,Hancock,Combined FTE,0,0,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,2,6,Hancock,Students per counselor,473.00,473.00,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,3,2,West Virginia,Enrollment,"237,658",237658,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,3,3,West Virginia,Total FTE,783.8,783.80,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,3,4,West Virginia,HS position FTE,259,259.00,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,3,5,West Virginia,Combined FTE,45.2,45.20,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,15,3,6,West Virginia,Students per counselor,303.21,303.21,WVDE 2024–25 counselor tables,primary
+WVHEPC,data.html,16,1,2,John Marshall,Directory evidence,Four counselor caseloads listed ( S44 John Marshall counseling department ).,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,16,2,2,Weir,Directory evidence,The 2026–27 handbook lists one counselor and a social worker ( S45 Weir 2026–27 student handbook · S59 Weir school office · request the 2025,,Context or narrative. No numeric claim certified.,context
+WVHEPC,data.html,18,1,2,A Need,Points,24,24,34 CFR 645.31,primary
+WVHEPC,data.html,18,2,2,B Objectives,Points,9,9,34 CFR 645.31,primary
+WVHEPC,data.html,18,3,2,C Operation,Points,30,30,34 CFR 645.31,primary
+WVHEPC,data.html,18,4,2,D Support,Points,16,16,34 CFR 645.31,primary
+WVHEPC,data.html,18,5,2,E Personnel,Points,8,8,34 CFR 645.31,primary
+WVHEPC,data.html,18,6,2,F Budget,Points,5,5,34 CFR 645.31,primary
+WVHEPC,data.html,18,7,2,G Evaluation,Points,8,8,34 CFR 645.31,primary
+WVHEPC,index.html,1,1,2,Grade 11 math,John Marshall,27.43%,27.43,WVDE math,primary
+WVHEPC,index.html,1,1,3,Grade 11 math,Weir,19.12%,19.12,WVDE math,primary
+WVHEPC,index.html,1,1,4,Grade 11 math,WV,20.61%,20.61,WVDE math,primary
+WVHEPC,index.html,1,2,2,Grade 11 science,John Marshall,35.40%,35.40,WVDE science,primary
+WVHEPC,index.html,1,2,3,Grade 11 science,Weir,19.85%,19.85,WVDE science,primary
+WVHEPC,index.html,1,2,4,Grade 11 science,WV,23.61%,23.61,WVDE science,primary
+WVHEPC,index.html,1,3,2,Attendance,John Marshall,92.92%,92.92,WVDE attendance,primary
+WVHEPC,index.html,1,3,3,Attendance,Weir,95.21%,95.21,WVDE attendance,primary
+WVHEPC,index.html,1,3,4,Attendance,WV,92.84%,92.84,WVDE attendance,primary
+WVHEPC,index.html,1,4,2,Graduation,John Marshall,97.93%,97.93,WVDE graduation,primary
+WVHEPC,index.html,1,4,3,Graduation,Weir,98.36%,98.36,WVDE graduation,primary
+WVHEPC,index.html,1,4,4,Graduation,WV,92.80%,92.8,WVDE graduation,primary
+WVHEPC,index.html,1,5,2,College-going,John Marshall,44.3%,44.3,WVHEPC summer/fall snapshots,primary
+WVHEPC,index.html,1,5,3,College-going,Weir,55.4%,55.4,WVHEPC summer/fall snapshots,primary
+WVHEPC,index.html,1,5,4,College-going,WV,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+WVHEPC,objectives.html,1,1,2,GPA,Selection points,1,1,34 CFR 645.31 objective points,primary
+WVHEPC,objectives.html,1,1,3,GPA,PE points if met,1.5,1.5,34 CFR 645.32 prior experience,primary
+WVHEPC,objectives.html,1,2,2,Standardized assessments,Selection points,1,1,34 CFR 645.31 objective points,primary
+WVHEPC,objectives.html,1,2,3,Standardized assessments,PE points if met,1.5,1.5,34 CFR 645.32 prior experience,primary
+WVHEPC,objectives.html,1,3,2,Secondary retention and graduation,Selection points,2,2,34 CFR 645.31 objective points,primary
+WVHEPC,objectives.html,1,3,3,Secondary retention and graduation,PE points if met,3,3,34 CFR 645.32 prior experience,primary
+WVHEPC,objectives.html,1,4,2,Rigorous secondary program,Selection points,1,1,34 CFR 645.31 objective points,primary
+WVHEPC,objectives.html,1,4,3,Rigorous secondary program,PE points if met,1.5,1.5,34 CFR 645.32 prior experience,primary
+WVHEPC,objectives.html,1,5,2,Postsecondary enrollment,Selection points,3,3,34 CFR 645.31 objective points,primary
+WVHEPC,objectives.html,1,5,3,Postsecondary enrollment,PE points if met,3,3,34 CFR 645.32 prior experience,primary
+WVHEPC,objectives.html,1,6,2,Postsecondary completion,Selection points,1,1,34 CFR 645.31 objective points,primary
+WVHEPC,objectives.html,1,6,3,Postsecondary completion,PE points if met,1.5,1.5,34 CFR 645.32 prior experience,primary
+WVHEPC,overview.html,1,1,2,Weir High School · P047M220430,FY 2025 funded places,60,60,Local historical funded participant count,local
+WVHEPC,overview.html,1,1,3,Weir High School · P047M220430,FY 2025 award,"$299,038",299038,USAspending modification 4,primary
+WVHEPC,overview.html,1,1,4,Weir High School · P047M220430,FY 2025 per place,"$4,983.97",4983.97,Award per historical participant,calculated
+WVHEPC,overview.html,1,1,5,Weir High School · P047M220430,"Aug. 13, 2026 continuation obligation","$299,038",299038,USAspending modification 5,primary
+WVHEPC,overview.html,1,2,2,John Marshall High School · P047M220431,FY 2025 funded places,60,60,Local historical funded participant count,local
+WVHEPC,overview.html,1,2,3,John Marshall High School · P047M220431,FY 2025 award,"$299,038",299038,USAspending modification 4,primary
+WVHEPC,overview.html,1,2,4,John Marshall High School · P047M220431,FY 2025 per place,"$4,983.97",4983.97,Award per historical participant,calculated
+WVHEPC,overview.html,1,2,5,John Marshall High School · P047M220431,"Aug. 13, 2026 continuation obligation","$214,311",214311,USAspending modification 5,primary
+WVHEPC,overview.html,1,3,2,Combined,FY 2025 funded places,120,120,Local historical funded participant count,local
+WVHEPC,overview.html,1,3,3,Combined,FY 2025 award,"$598,076",598076,USAspending modification 4,primary
+WVHEPC,overview.html,1,3,4,Combined,FY 2025 per place,"$4,983.97",4983.97,Award per historical participant,calculated
+WVHEPC,overview.html,1,3,5,Combined,"Aug. 13, 2026 continuation obligation","$513,349",513349,USAspending modification 5,primary
+WVHEPC,overview.html,2,1,2,John Marshall,Math,27.43%,27.43,WVDE SY26 grade 11,primary
+WVHEPC,overview.html,2,1,3,John Marshall,Science,35.40%,35.40,WVDE SY26 grade 11,primary
+WVHEPC,overview.html,2,2,2,Weir,Math,19.12%,19.12,WVDE SY26 grade 11,primary
+WVHEPC,overview.html,2,2,3,Weir,Science,19.85%,19.85,WVDE SY26 grade 11,primary
+WVHEPC,overview.html,2,3,2,West Virginia,Math,20.61%,20.61,WVDE SY26 grade 11,primary
+WVHEPC,overview.html,2,3,3,West Virginia,Science,23.61%,23.61,WVDE SY26 grade 11,primary
+WVHEPC,overview.html,3,1,2,Marshall,Ratio,285.14:1,285.14,WVDE 2025–26 counselor workbook,primary
+WVHEPC,overview.html,3,2,2,Hancock,Ratio,467.86:1,467.86,WVDE 2025–26 counselor workbook,primary
+WVHEPC,overview.html,3,3,2,WV,Ratio,300.06:1,300.06,WVDE 2025–26 counselor workbook,primary
+WVHEPC,overview.html,3,4,2,ASCA recommended,Ratio,250:1,"250, 1",ASCA school counselor roles and ratios,primary
+WVHEPC,overview.html,4,1,2,A Need,Points,24,24,34 CFR 645.31,primary
+WVHEPC,overview.html,4,2,2,B Objectives,Points,9,9,34 CFR 645.31,primary
+WVHEPC,overview.html,4,3,2,C Operation,Points,30,30,34 CFR 645.31,primary
+WVHEPC,overview.html,4,4,2,D Support,Points,16,16,34 CFR 645.31,primary
+WVHEPC,overview.html,4,5,2,E Personnel,Points,8,8,34 CFR 645.31,primary
+WVHEPC,overview.html,4,6,2,F Budget,Points,5,5,34 CFR 645.31,primary
+WVHEPC,overview.html,4,7,2,G Evaluation,Points,8,8,34 CFR 645.31,primary
+WVHEPC,schools.html,1,1,2,John Marshall Marshall,All grades 2025–26,"1,022",1022,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,1,3,John Marshall Marshall,Grades 9–12 2025–26,"1,022",1022,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,1,4,John Marshall Marshall,2025 cohort,241,241,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,1,5,John Marshall Marshall,Graduates,236,236,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,1,6,John Marshall Marshall,Graduation rate,97.93%,97.93,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,2,2,Weir Hancock,All grades 2025–26,590,590,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,2,3,Weir Hancock,Grades 9–12 2025–26,590,590,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,2,4,Weir Hancock,2025 cohort,122,122,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,2,5,Weir Hancock,Graduates,120,120,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,1,2,6,Weir Hancock,Graduation rate,98.36%,98.36,WVDE enrollment and graduation,primary
+WVHEPC,schools.html,2,1,2,John Marshall Marshall,2023,49.8%,49.8,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,1,3,John Marshall Marshall,2024,43.9%,43.9,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,1,4,John Marshall Marshall,2025,44.3%,44.3,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,1,5,John Marshall Marshall,2025 gap vs. WV,−2.7 pp,-2.7,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,2,2,Weir Hancock,2023,50.6%,50.6,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,2,3,Weir Hancock,2024,46.1%,46.1,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,2,4,Weir Hancock,2025,55.4%,55.4,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,2,5,Weir Hancock,2025 gap vs. WV,'+8.4 pp,8.4,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,3,2,West Virginia,2023,47.4%,47.4,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,3,3,West Virginia,2024,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,2,3,4,West Virginia,2025,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+WVHEPC,schools.html,3,1,2,John Marshall Marshall,Enrollment,"1,068",1068,Federal CRDC 2023–24,primary
+WVHEPC,schools.html,3,1,3,John Marshall Marshall,Counselor FTE,3,3,Federal CRDC 2023–24,primary
+WVHEPC,schools.html,3,1,4,John Marshall Marshall,Students per FTE,356.00,356.00,Federal CRDC 2023–24,primary
+WVHEPC,schools.html,3,2,2,Weir Hancock,Enrollment,570,570,Federal CRDC 2023–24,primary
+WVHEPC,schools.html,3,2,3,Weir Hancock,Counselor FTE,2,2,Federal CRDC 2023–24,primary
+WVHEPC,schools.html,3,2,4,Weir Hancock,Students per FTE,285.00,285.00,Federal CRDC 2023–24,primary
+WVHEPC,source-access.html,1,1,3,John Marshall High School,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+WVHEPC,source-access.html,1,1,4,John Marshall High School,Enrollment,"1,048",1048,NCES CCD 2024–25 school file,primary
+WVHEPC,source-access.html,1,1,5,John Marshall High School,NCES ID,NCES 540075000594 ↗,540075000594,NCES CCD 2024–25 school file,primary
+WVHEPC,source-access.html,1,2,3,Weir High School,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+WVHEPC,source-access.html,1,2,4,Weir High School,Enrollment,583,583,NCES CCD 2024–25 school file,primary
+WVHEPC,source-access.html,1,2,5,Weir High School,NCES ID,NCES 540045000269 ↗,540045000269,NCES CCD 2024–25 school file,primary
+WVHEPC,source-access.html,2,1,3,John Marshall High School,Identified,421,421,Local CEP record,local
+WVHEPC,source-access.html,2,1,4,John Marshall High School,CEP enrollment,"1,029",1029,Local CEP record,local
+WVHEPC,source-access.html,2,1,5,John Marshall High School,Percentage,40.91%,40.91,Identified students divided by enrollment,calculated
+WVHEPC,source-access.html,2,1,6,John Marshall High School,PDF page,8,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,2,2,3,Weir High School,Identified,198,198,Local CEP record,local
+WVHEPC,source-access.html,2,2,4,Weir High School,CEP enrollment,582,582,Local CEP record,local
+WVHEPC,source-access.html,2,2,5,Weir High School,Percentage,34.02%,34.02,Identified students divided by enrollment,calculated
+WVHEPC,source-access.html,2,2,6,Weir High School,PDF page,4,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,3,1,2,P047M220430,Fiscal year,2025,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,3,1,3,P047M220430,Funded places,60,60,"Local award list, confirm against current notice",local
+WVHEPC,source-access.html,3,1,4,P047M220430,Annual award,"$299,038",299038,USAspending transaction for corresponding year,primary
+WVHEPC,source-access.html,3,2,2,P047M220431,Fiscal year,2025,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,3,2,3,P047M220431,Funded places,60,60,"Local award list, confirm against current notice",local
+WVHEPC,source-access.html,3,2,4,P047M220431,Annual award,"$299,038",299038,USAspending transaction for corresponding year,primary
+WVHEPC,source-access.html,3,3,2,P047M220430,Fiscal year,2024,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,3,3,3,P047M220430,Funded places,60,60,"Local award list, confirm against current notice",local
+WVHEPC,source-access.html,3,3,4,P047M220430,Annual award,"$299,038",299038,USAspending transaction for corresponding year,primary
+WVHEPC,source-access.html,3,4,2,P047M220431,Fiscal year,2024,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,3,4,3,P047M220431,Funded places,60,60,"Local award list, confirm against current notice",local
+WVHEPC,source-access.html,3,4,4,P047M220431,Annual award,"$299,038",299038,USAspending transaction for corresponding year,primary
+WVHEPC,source-access.html,4,1,2,John Marshall absenteeism,What to check,The federal file reports 423 chronically absent students in 2022–23. Request the denominator before citing a percentage.,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,4,2,2,Weir absenteeism,What to check,The federal file reports 102 chronically absent students in 2022–23. Request the denominator before citing a percentage.,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,4,6,2,U.S. Education Department · Upward Bound Math and Science,What to check,Search for 84.047M. Confirm the active notice and reporting instructions for Upward Bound Math and Science.,,Context or narrative. No numeric claim certified.,context
+WVHEPC,source-access.html,4,6,3,U.S. Education Department · Upward Bound Math and Science,Related resource,Search Grants.gov ↗ · 34 CFR Part 645 ↗,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,1,1,3,Federal FY 2025 UBMS awards (local record) S01,How to check it,"P047M220430 and P047M220431; 60 funded participants and $299,038 each. Confirm current continuation awards. FY 2025 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,1,2,3,Federal FY 2024 UBMS awards (local record) S02,How to check it,Same two award IDs; cross-check funding and participants. FY 2024 · Primary,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,1,3,3,WVHEPC 2022 announcement S03,How to check it,WVHEPC identifies both schools and the West Liberty University partnership. See S79 and S80 for the award assigned to each school. Nov 2022 ,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,2,1,3,ED UBMS program 84.047M (local) S05,How to check it,"Monitor correct competition; last verified notice FY 2022, not regular UB 84.047A. Current · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,2,2,3,FY 2022 UBMS Notice Inviting Applications S06,How to check it,"Historical guidance only; do not assume prior preferences, limits, or deadlines apply in 2027. 2022 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,2,3,3,"34 CFR 645.31, Selection criteria S07",How to check it,Use subsection (a)(2) for four UBMS Need factors and (b)–(g) for remaining 76 points. Current CFR · Primary,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,2,4,3,Regular UB FY 2027 opportunity (comparison only) S24,How to check it,Do not use regular UB notice as the governing UBMS application. 84.047A · Primary,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,2,5,3,Grants.gov opportunity search S25,How to check it,"As of January 1, 2027, no FY 2027 UBMS deadline was verified. Search posted and forecasted notices for Upward Bound Math and Science (84.047",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,2,6,3,"34 CFR 645, complete program regulations S50",How to check it,"See definitions and eligibility §§645.4, 645.3; required and permissible services §§645.11–.14; assurances §645.21; costs §§645.40–.41. Curr",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,3,1,3,WVDE assessment overview S21,How to check it,"Grade 11 SAT School Day math/science, proficiency thresholds, reporting and links to ZoomWV. Current · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,3,2,3,WVDE SY26 assessment workbook S26,How to check it,"2025–26 grade 11 math and science. Use SY26 Schl & Dist Prof by Grade, statewide and school 502 in districts 048 and 029. Compare the same a",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,3,3,3,WVDE SY25 assessment workbook S27,How to check it,2024–25 grade 11 math and science. Compare school 502 in Marshall (048) and Hancock (029) with the statewide row from this workbook. 2024–25,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,3,4,3,WVDE 2026 statewide math results S28,How to check it,Rounded grade 11 accountability results. Use the grade-level WVDE workbooks S26 and S27 for matched comparisons. 2022–26 · Primary; inspecte,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,3,5,3,WVDE 2026 statewide science results S29,How to check it,Rounded grade 11 accountability results. Use the grade-level WVDE workbooks S26 and S27 for matched comparisons. 2022–26 · Primary; inspecte,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,3,6,3,DistrictFacts — John Marshall school record S30,How to check it,"Supplemental John Marshall record. Use the original WVDE assessments, enrollment, direct certification and CRDC records for the comparison. ",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,3,7,3,DistrictFacts — Weir school record S31,How to check it,"Supplemental Weir record. Use the original WVDE assessments, enrollment, direct certification and CRDC records for the comparison. 2024–26 ·",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,4,1,3,Civil Rights Data Collection public-use file S32,How to check it,"Use NCES IDs 540075000594 and 540045000269. Match the Enrollment, School Support, Advanced Placement and Dual Enrollment files. Counts cover",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,4,2,3,"John Marshall course catalog 2025–26, p. 19 S33",How to check it,"Page 19 lists AP Calculus and AP Statistics. Confirm current sections, seats and lab access with the school. 2025–26 · School source",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,4,4,3,Weir 2025–26 programs of study S62,How to check it,The school links this 2025–26 program guide. Confirm which courses ran and which are available now. 2025–26 · School guide,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,1,3,QuickFacts · Marshall County,How to check it,"Household income, adult educational attainment, broadband and computer; match state years. ACS 2020–24 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,2,3,QuickFacts · Hancock County,How to check it,"Same fields as Marshall; income is household median, not family income. ACS 2020–24 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,3,3,QuickFacts · West Virginia,How to check it,"State benchmarks for adult attainment, household income and digital access. ACS 2020–24 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,4,3,Census 2025 SAIPE district file,How to check it,"Rows 00450 Hancock and 00750 Marshall; read total population, ages 5–17 and children in poverty. WV = sum all 55 district rows. Divide pover",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,5,3,"ACS median family income, B19113",How to check it,"Hancock and Marshall median family income, compare WV same table; distinguish from household income. 2020–24 ACS · Primary table",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,6,3,NIH HDPulse ACS median family income S38,How to check it,"Hancock $81,598; Marshall $72,468; WV $77,710; US $99,999. Use B19113 to verify. 2020–24 ACS · Federal secondary tabulation; extracted",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,7,3,John Marshall · 2025–26 CEP extract S39,How to check it,"Marshall school 502: 421 identified / 1,029 = 40.91%. Do not interpret as eligible TRIO count. 2025–26 CEP file · Local extract · original u",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,8,3,Weir · 2025–26 CEP extract S40,How to check it,Hancock school 502: 198 identified / 582 = 34.02%. Separate CEP snapshot from fall headcount. 2025–26 CEP file · Local extract · original un,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,9,3,Census SAIPE 2025 school district documentation,How to check it,"School-district estimates refer to resident children ages 5–17 in families in poverty, not enrollment or TRIO eligibility. 2025 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,10,3,"WV district estimates, 2024",How to check it,Use both counts to calculate the comparison rate for ages 5–17. 2024 · Primary,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,11,3,Families below poverty,How to check it,"All families, all races and both sexes. Compare the number and percentage of families in poverty. ACS 2020–24 · Federal tabulation",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,12,3,Median household income,How to check it,Select all households and 2024 dollars. Compare with median family income separately. ACS 2020–24 · Federal tabulation,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,13,3,Adults with a high school diploma or higher,How to check it,Use the 2024 column of the five-year series for adults age 25 and older. ACS 2020–24 · Federal tabulation,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,14,3,Adults with a bachelor’s degree or higher,How to check it,Use the 2024 column of the five-year series for adults age 25 and older. ACS 2020–24 · Federal tabulation,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,5,15,3,United States benchmarks,How to check it,"Match the five-year period for income, adult education and digital access. ACS 2020–24 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,6,1,3,NCES — John Marshall High School S15,How to check it,"NCES ID 540075000594, grades 9–12, 1,048 students; match reporting year. 2024–25 · Primary",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,6,2,3,NCES · Weir High School · 540045000269 S16,How to check it,NCES ID 540045000269; verify school enrollment in CCD search. State enrollment source may differ by one. 2024–25 · Primary; direct profile m,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,6,3,3,WVDE ZoomWV · headcount enrollment S18,How to check it,"Filter year, district 029 Hancock / 048 Marshall, school 502 in each. Headcount, grades 9–12. Remove existing filter chips before switching.",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,6,4,3,WVDE SY26 enrollment and school composition workbook S35,How to check it,"Use total enrollment, district 048 or 029, school 502. The respective counts are 1,022 and 590. 2025–26 · Primary · checked against publishe",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,6,5,3,WVDE percent needy workbook S36,How to check it,"Use the 2025–26 report enrollment, 434 of 1,054 at John Marshall and 248 of 590 at Weir. The denominator can differ from fall headcount. SY2",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,6,6,3,Weir High School · NCES 540045000269 S61,How to check it,NCES recorded 583 in 2024–25. The state fall count was 582 in a secondary tabulation. The live profile updates annually. 2024–25 · Primary,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,7,1,3,WVDE ZoomWV · annual dropout summary S19,How to check it,"Choose 2024–25, grades 7–12 and districts 048 or 029. Clear filters for statewide Total (0.60%) and Low SES (3.10%). 2024–25 · Primary · che",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,7,2,3,WVDE ZoomWV · graduation summary S20,How to check it,"Filter year 2024–25, district 029 or 048; then school 502 for respective school. Four-year graduation trend and Total/Low SES bars; remove o",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,7,3,3,WVDE accountability and Balanced Scorecard S46,How to check it,Use district and school codes to match the annual attendance rates in S72 and S73. Chronic absence is a separate measure. Current · Primary ,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,7,4,3,Public School Review — John Marshall (local) S47,How to check it,Historical secondary profile. Use the federal count of 423 for 2022–23 (S77). The school rate needs a matched denominator. 2022–23 · Seconda,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,7,5,3,Public School Review — Weir (local) S48,How to check it,Historical secondary profile. Use the federal count of 102 for 2022–23 (S77). The school rate needs a matched denominator. 2022–23 · Seconda,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,7,6,3,WVDE four-year graduation workbook S58,How to check it,"Select 2025 Cohort 4-Year. John Marshall had 236 graduates out of 241, Weir 120 out of 122. Check low-SES rates in the same workbook. 2025 c",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,8,1,3,WVHEPC historical CGR booklet — John Marshall S12,How to check it,"John Marshall and county historical rounded figures. Use as its own series, not as replacement for P-20 current dashboard. Classes 2019–23 ·",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,8,2,3,WVHEPC historical CGR booklet — Weir S13,How to check it,Weir and county historical rounded figures. Classes 2019–23 · Primary,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,8,3,3,WVHEPC College-Going Rate Explorer S14,How to check it,"Click Snapshot → HS Graduation Year 2023, 2024, 2025 → Summer/Fall timeframe. Read John Marshall, Weir and Statewide bars. See Methodology; ",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,9,1,3,WVDE FTE counselors by position S41,How to check it,"Hancock 7 total FTE (3 HS), Marshall 14 total (4.4 HS, 1 combined), WV 783.8 total. District level only. 2024–25 · Primary; extracted",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,9,2,3,WVDE students per counselor FTE S42,How to check it,Hancock 3311/7=473; Marshall 4098/14=292.71; WV 237658/783.8=303.21. Pages 2–3 include ratio and rankings. 2024–25 · Primary; extracted,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,9,3,3,ASCA school counselor recommended ratio S43,How to check it,"250 students per counselor is professional benchmark, not legal requirement. Match scope and FTE. Current recommendation · Professional asso",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,9,5,3,Weir High · 2026–27 handbook (PDF) S45,How to check it,Page 1 lists a counselor and a social worker. Confirm assigned counselor FTE with the school. 2026–27 · School source,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,9,6,3,Weir school office · request the 2025–26 agenda S59,How to check it,The archived agenda is unavailable. Ask Weir for the 2025–26 roster and assigned counselor FTE. 2025–26 · Contact for verification,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,10,1,3,WVDE request aggregate data S22,How to check it,"Request school-specific attendance, dropout, grade 11 math/science by subgroup, course enrollment and other unsuppressed aggregate measures.",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,10,2,3,ED TRIO current-year low-income levels (local) S49,How to check it,"Actual eligibility is preceding-year taxable family income ≤150% of poverty guideline, not CEP or SAIPE. Confirm first-generation and STEM i",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,11,2,3,ED UB/UBMS APR documentation S51,How to check it,"Use official APR instructions, approved objectives and PE policy; retain individual PE reports for 2023–24, 2024–25 and 2025–26 by PR award.",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,12,1,3,WVHEPC student affairs fact sheet S23,How to check it,Historical service activity evidence; verify current implementation and project-specific activity counts. 2023–24 · Primary,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,13,1,3,West Liberty College of Sciences (local) S52,How to check it,"Evidence of potential STEM faculty, laboratories, majors and mentoring resources; written 2027 support commitments required. Current academi",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,17,1,3,WVDE · 2025–26 attendance (CSV) S72,How to check,"Filter by district and school code, select Totals and read Attendance_Rate. For West Virginia use 999-999 with a blank school type.",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,17,4,3,WVDE · 2025–26 counselors and ratios (XLSX) S75,How to check,"Sheet 1 lists positions. Sheet 2 reports district enrollment, counselor FTE and students per FTE. The district totals include all grades.",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,17,7,3,ED Data Express · chronic absence files S78,How to check,Use the 2022–23 download and the all-student group. School count and district rate have different units.,,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,17,8,3,USAspending · P047M220430 S79,How to check,"Weir High School. See the award description and the August 13, 2026 continuation under Transaction History, modification 5.",,Context or narrative. No numeric claim certified.,context
+WVHEPC,sources.html,17,9,3,USAspending · P047M220431 S80,How to check,"John Marshall High School. See the award description and the August 13, 2026 continuation under Transaction History, modification 5.",,Context or narrative. No numeric claim certified.,context

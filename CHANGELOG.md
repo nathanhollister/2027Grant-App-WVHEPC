@@ -1,5 +1,10 @@
 # Change log
 
+## 2027-01-01 · Director review
+
+- Corrected S34 to open the Weir High School programs of study page. Kept the school office link and dated program booklet separate.
+- Checked enrollment against the 2024–25 NCES file and linked the original dataset. See the [audit report and logs](_audit/2027-01-01/README.md).
+
 ## 2027-01-01
 
 ### School and district verification
