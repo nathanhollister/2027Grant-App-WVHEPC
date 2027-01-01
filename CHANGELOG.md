@@ -2,6 +2,15 @@
 
 ## 2027-01-01
 
+### Director home and evidence review
+
+- Added a director home, full Overview, searchable sources and a school comparison for John Marshall and Weir. The separate FY 2027 UBMS notice still needs confirmation.
+- Replaced rounded accountability percentages with grade 11 state results from the same WVDE workbooks as the school figures. The 2025–26 statewide rates are 20.61% in math and 23.61% in science.
+- Added the statewide low-SES dropout comparison (3.10%, grades 7–12 in 2024–25). Rechecked district figures, ACS, SAIPE, 2025 graduation, 2023–25 college-going, fall enrollment and direct certification denominators.
+- Verified 2023–24 AP, dual enrollment and school counselor staffing in the federal CRDC files. Keep those figures separate from current staffing and available seats.
+- Named agencies, reports, local records and download topics across pages and CSV previews.
+
+
 ### Source link review
 
 - Checked 56 distinct non-Census destinations, including links in published downloads. 43 returned a usable page, file or interactive application on the initial check. 8 needed a local alternative, including 0 that returned a browser check. The remaining 5 received replacement links or an archived record.
