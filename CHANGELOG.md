@@ -2,6 +2,13 @@
 
 ## 2027-01-01
 
+### School and district verification
+
+- [Compared attendance](data.html#verification) across 2024–25 and 2025–26 and checked grade-level enrollment and 2025 graduation counts against WVDE files.
+- Added 2025–26 district counselor FTE and ratios. Checked annual dropout for grades 7–12 in ZoomWV. School dropout rates and current grades 9–12 counselor FTE still require local records.
+- Published [school evidence](data/school-verification.csv) and [district evidence](data/district-verification.csv) with primary sources. Added both to the table viewer.
+- Matched Weir and John Marshall to federal project descriptions and listed the 2026 obligations separately from FY 2025 awards. Checked the UBMS notice status. Replaced secondary chronic absence percentages with federal counts.
+
 ### Director home and evidence review
 
 - Added a director home, full Overview, searchable sources and a school comparison for John Marshall and Weir. The separate FY 2027 UBMS notice still needs confirmation.
