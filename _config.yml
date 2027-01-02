@@ -3,4 +3,28 @@ exclude:
   - CHANGELOG.md
   - README.md
   - _audit
-  - data
+  # Match files inside data only. A bare data entry also hides data.html.
+  - 'data/**'
+  - data/acs-2020-2024.csv
+  - data/assessment.csv
+  - data/awards.csv
+  - data/college-going/john-marshall.pdf
+  - data/college-going/weir.pdf
+  - data/college-going-2019-2023.csv
+  - data/college-going-2023-2025.csv
+  - data/county-context.csv
+  - data/district-outcomes.csv
+  - data/district-verification.csv
+  - data/drafting-checklist.csv
+  - data/need-evidence-register.csv
+  - data/objective-template.csv
+  - data/saipe-2024-wv.csv
+  - data/saipe-2025-wv.csv
+  - data/school-comparison.csv
+  - data/school-need.csv
+  - data/school-reference.csv
+  - data/school-verification.csv
+  - data/sd24-wv.txt
+  - data/sd25-wv.txt
+  - data/source-register.csv
+  - data/stem-course-evidence.csv
