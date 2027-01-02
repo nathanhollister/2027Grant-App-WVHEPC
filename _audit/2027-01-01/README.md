@@ -1,6 +1,14 @@
 # WVHEPC grant site audit
 
-**January 1, 2027 · Pending director review.** The corrections are staged on a separate branch. No live pages changed during this audit.
+**January 1, 2027 · Follow-up after the director review.** The initial corrections were merged. The original audit below records the earlier state of the site.
+
+Checked all 6 Summer/Fall rates for 2 target schools against both county and combined WVHEPC exports for 2023–25. All matched. The West Virginia benchmarks were 47.4%, 47.0% and 47.0%, respectively. See the [school comparison](../../data/school-comparison.csv) and the [source register](../../data/source-register.csv).
+
+Recovered Weir’s [2025–26 handbook, p. 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2463/Whs/1d48ca45-4198-4791-9d35-4f9841d84b09/2025-2026_Student_Agenda.pdf?disposition=inline#page=1) and compared it with [2026–27, p. 1](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2463/Whs/ddaf650c-224b-4959-873f-2f7b7cf65233/2026-2027-STUDENT-HANDBOOK.pdf?disposition=inline#page=1). The first lists two counselors. The second lists one counselor and a social worker. Neither establishes FTE. John Marshall lists four surname groups. Linked the [2025–26 Hancock County course guide](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2463/Whs/f42a12fa-3b97-4e42-8497-b5806ebc1f71/2025-2026_updated_3.6.25.pdf?disposition=inline) directly. Confirm current staffing, course sections and capacity with the schools.
+
+Enrollment totals, grades 9–12 enrollment, 2025 four-year cohorts and graduates, graduation rates, 2024–25 and 2025–26 attendance, and published district counselor ratios matched the WVDE source files used for comparison. These checks do not verify current school staffing or participant outcomes.
+
+## Original audit
 
 [Audited main revision](https://github.com/nathanhollister/2027Grant-App-WVHEPC/tree/264a729f4cf4ef7646cff9eb5c609de6467f991e) · [Review the proposed changes](https://github.com/nathanhollister/2027Grant-App-WVHEPC/compare/main...review/grant-audit-2027-01-01) · [Public site](https://nathanhollister.github.io/2027Grant-App-WVHEPC/)
 
