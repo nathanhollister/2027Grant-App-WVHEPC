@@ -1,5 +1,10 @@
 # Change log
 
+## 2027-01-01 · Compact grant home page
+
+- Match the WVU Tech layout across the grant sites. Keep submission tasks in a scrolling panel beside the comparison table, with annual funding in a second tab.
+- Track John Marshall and Weir separately in the browser. Preserve the UBMS deadline warning and keep the regular UB deadline out of the countdown.
+
 ## 2027-01-01 · School college-going reports and source verification
 
 - Checked all 6 Summer/Fall rates for 2 target schools against both county and combined WVHEPC exports for 2023–25. All matched. The West Virginia benchmarks were 47.4%, 47.0% and 47.0%, respectively.
