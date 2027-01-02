@@ -1,158 +1,36 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Independent grant planning resource for WVHEPC Upward Bound Math and Science."><title>Research table preview | WVHEPC UBMS Grant Research</title><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/guide.css?v=20270101d"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Independent grant planning resource for WVHEPC Upward Bound Math and Science."><title>Research table preview | WVHEPC UBMS Grant Research</title><link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/guide.css?v=20270101d"><link rel="stylesheet" href="assets/tables.css?v=publisher1"><script src="assets/tables.js?v=publisher1" defer></script><script src="assets/preview.js?v=publisher1" defer></script></head>
 <body class="wv-guide"><a class="skip" href="#main">Skip to main content</a><header class="top"><div class="top-inner"><a class="identity" href="index.html"><span class="identity-mark" aria-hidden="true"></span><span>WEST VIRGINIA UBMS<small>2027 GRANT PLANNING RESOURCE</small></span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="overview.html">Overview</a><a href="schools.html">Schools</a><a href="data.html">Need</a><a href="objectives.html">Objectives</a><a href="budget.html">Budget</a><a href="sources.html">Sources</a><a href="preview.html" aria-current="page">Tables</a></nav></div></header>
-<section class="hero"><div class="hero-inner"><div><p class="eyebrow">West Virginia Higher Education Policy Commission · 84.047M</p><h1>Research table preview</h1><p>Inspect the same public data provided in the downloadable CSV files.</p></div></div></section>
-<main id="main"><p class="audit">Evidence review · January 1, 2027 · <a href="census.html" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="U.S. Census Bureau · county tables (local table)" aria-label="Census · county tables (local) · U.S. Census Bureau · county tables (local table)">Census tables (local) <span aria-hidden="true">↗</span></a> checked January 1, 2027</p><p class="note">Census links open the data on this site. The downloaded CSV retains the original source addresses.</p><div class="card"><label for="file">Research table</label><select id="file" style="max-width:100%"><option value="awards.csv">Federal awards (awards.csv)</option><option value="county-context.csv">County data (county-context.csv)</option><option value="school-need.csv">Complete school data (school-need.csv)</option><option value="school-reference.csv">School identifiers (school-reference.csv)</option><option value="assessment.csv">Assessment (assessment.csv)</option><option value="stem-course-evidence.csv">STEM coursework (stem-course-evidence.csv)</option><option value="district-outcomes.csv">District outcomes (district-outcomes.csv)</option><option value="college-going-2023-2025.csv">Current college-going (college-going-2023-2025.csv)</option><option value="college-going-2019-2023.csv">Historical college-going (college-going-2019-2023.csv)</option><option value="need-evidence-register.csv">Need checklist (need-evidence-register.csv)</option><option value="drafting-checklist.csv">Narrative checklist (drafting-checklist.csv)</option><option value="objective-template.csv">Objectives &amp; PE template (objective-template.csv)</option><option value="school-comparison.csv">School comparison · enrollment, graduation, college-going and counselors</option><option value="school-verification.csv">Schools · attendance, enrollment, graduation and staffing</option><option value="district-verification.csv">Districts · annual dropout, counselor ratios and chronic absence</option><option value="source-register.csv">Source catalogue (source-register.csv)</option>
-<option value="acs-2020-2024.csv">ACS income, poverty, education and access, 2020–24</option>
-<option value="saipe-2025-wv.csv">West Virginia district poverty, 2025</option>
-<option value="saipe-2024-wv.csv">West Virginia district poverty, 2024</option></select> <a id="download" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" class="button" download href="data/awards.csv" title="Download · Federal awards (CSV)">Federal awards (CSV)</a><p id="message" role="status">Loading table…</p><div id="result" class="table-wrap" tabindex="0" role="region" aria-label="CSV table"></div></div><script>
-// The downloaded CSV preserves the original citation. Only the preview uses local tables.
-function censusReference(url) {
-  if (!/(^|\.)census\.gov$/i.test(url.hostname)) return null;
-  const path = url.pathname.toLowerCase();
-  if (path.includes('/saipe/')) return ['districts', 'District poverty'];
-  if (path.includes('/quickfacts/')) {
-    const place = path.split('/').find(part => /^(us|wv|[a-z]+countywestvirginia)$/.test(part));
-    if (!place) return ['households', 'Household data'];
-    const area = place === 'wv' ? 'west-virginia' : place === 'us' ? 'united-states' :
-      place.replace(/countywestvirginia$/, '');
-    return ['households-' + area, 'Household data'];
-  }
-  if (path.includes('.s1501')) return ['education', 'Adult education'];
-  if (path.includes('.s1702')) return ['family', 'Family poverty'];
-  if (path.includes('.b19113') || path.includes('.s1901')) return ['family', 'Family income'];
-  return ['main', 'Census tables'];
-}
-
-const sourceTitles = {
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Marshall": "WVHEPC · Marshall County school rates, class of 2023 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Marshall": "WVHEPC · Marshall County school rates, class of 2024 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Marshall": "WVHEPC · Marshall County school rates, class of 2025 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Hancock": "WVHEPC · Hancock County school rates, class of 2023 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Hancock": "WVHEPC · Hancock County school rates, class of 2024 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Hancock": "WVHEPC · Hancock County school rates, class of 2025 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Hancock,Marshall": "WVHEPC · Hancock and Marshall counties, class of 2023 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Hancock,Marshall": "WVHEPC · Hancock and Marshall counties, class of 2024 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Hancock,Marshall": "WVHEPC · Hancock and Marshall counties, class of 2025 (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Methodology.pdf?:showVizHome=no": "WVHEPC · College-going methodology (PDF)",
-  "https://nathanhollister.github.io/2027Grant-App-WVHEPC/data/college-going/john-marshall.pdf": "John Marshall · 2023–25 college-going summary (PDF)",
-  "https://nathanhollister.github.io/2027Grant-App-WVHEPC/data/college-going/weir.pdf": "Weir · 2023–25 college-going summary (PDF)",
-  "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2463/Whs/1d48ca45-4198-4791-9d35-4f9841d84b09/2025-2026_Student_Agenda.pdf?disposition=inline#page=1": "Weir High · 2025–26 student handbook (PDF), p. 1",
-  "https://whs.hancock.k12.wv.us/o/whs/page/programs-of-study": "Weir High · programs of study",
-  "https://wveis.k12.wv.us/essa/data/2026/essa_data_a.csv": "WVDE · 2025–26 attendance (CSV)",
-  "https://wveis.k12.wv.us/essa/data/2025/essa_data_a.csv": "WVDE · 2024–25 attendance (CSV)",
-  "https://wveis.k12.wv.us/essa/dashboard.html": "WVDE · Balanced Scorecard",
-  "https://wvde.us/media/9181/fte-counselors-26accxlsx": "WVDE · 2025–26 counselors and ratios (XLSX)",
-  "https://wvde.us/about-us/finance/school-finance/school-finance-data/2025-2026": "WVDE · 2025–26 school finance tables",
-  "https://eddataexpress.ed.gov/sites/default/files/2024-11/SY2223%20Chronic%20Absenteeism%20EDE%20110724.zip": "ED Data Express · 2022–23 chronic absence (ZIP)",
-  "https://eddataexpress.ed.gov/resources/reports-and-files/chronic-absenteeism-data": "ED Data Express · chronic absence files",
-  "https://www.usaspending.gov/award/ASST_NON_P047M220430_091/": "USAspending · P047M220430",
-  "https://www.usaspending.gov/award/ASST_NON_P047M220431_091/": "USAspending · P047M220431",
-  "https://hdpulse.nimhd.nih.gov/data-portal/social/table?demo=00010&demo_options=income_3&function=getTable&path=social&race=00&race_options=race_9_old_DNA_APM&sex=0&sex_options=sexboth_1&socialtopic=030&socialtopic_options=social_6&statefips=54&statefips_options=area_states": "NIH HDPulse · median family income",
-  "https://hdpulse.nimhd.nih.gov/data-portal/_social/poverty/table?demo=00007&statefips=54": "NIH HDPulse · family poverty",
-  "https://hdpulse.nimhd.nih.gov/data-portal/_social/income/table?demo=00011&statefips=54": "NIH HDPulse · median household income",
-  "https://www.census.gov/quickfacts/marshallcountywestvirginia": "Census QuickFacts · local demographics",
-  "https://data.census.gov/table/ACSDT5Y2024.B19113?g=040XX00US54_050XX00US54029,54051": "Census ACS B19113 · median family income",
-  "https://www.census.gov/quickfacts/hancockcountywestvirginia": "Census QuickFacts · local demographics",
-  "https://www.census.gov/quickfacts/WV": "Census QuickFacts · local demographics",
-  "https://www.census.gov/quickfacts/fact/table/US/SBO020222": "Census QuickFacts · local demographics",
-  "https://static.k12.wv.us/zoomwv/data/SY25_AssessmentResults_Public_All_Final.xlsx": "WVDE · 2024–25 assessment results (XLSX)",
-  "https://wvde.us/academics/assessment/general-summative-assessment": "WVDE · statewide assessment overview",
-  "https://wveis.k12.wv.us/wveis2004/SY26_AssessmentResults_Public_Final.xlsx": "WVDE · 2025–26 assessment results (XLSX)",
-  "https://www.ed.gov/media/document/ubmsfinal2025-113012.pdf#page=8": "U.S. Education Department · FY 2025 UBMS awards (PDF), p. 8",
-  "https://www.ed.gov/media/document/fy-2024-ubms-awards-109468.pdf#page=6": "U.S. Education Department · FY 2024 UBMS awards (PDF), p. 6",
-  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=113": "WVHEPC · 2019–23 college-going booklet (PDF), p. 113",
-  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=55": "WVHEPC · 2019–23 college-going booklet (PDF), p. 55",
-  "https://www.wvhepc.edu/resources/data-and-publication-center/cgr/": "WVHEPC · College-Going Rate Explorer",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023": "WVHEPC · 2023 statewide college-going snapshot (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024": "WVHEPC · 2024 statewide college-going snapshot (PDF)",
-  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025": "WVHEPC · 2025 statewide college-going snapshot (PDF)",
-  "https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-wv.txt": "Census SAIPE · 2025 WV district poverty (TXT)",
-  "https://zoomwv.k12.wv.us/Dashboard/dashboard/2145": "WVDE ZoomWV · annual dropout summary",
-  "https://zoomwv.k12.wv.us/Dashboard/dashboard/2111": "WVDE ZoomWV · graduation summary",
-  "https://wvde.us/media/9450/fte-counselors-25pdf#page=1": "WVDE · 2024–25 counselor staffing and ratios (PDF), p. 1",
-  "https://wvde.us/media/9450/fte-counselors-25pdf#page=2": "WVDE · 2024–25 counselor staffing and ratios (PDF), p. 2",
-  "https://www2.census.gov/programs-surveys/saipe/datasets/2024/2024-school-districts/sd24-wv.txt": "Census SAIPE · 2024 WV district poverty (TXT)",
-  "https://static.k12.wv.us/zoomwv/data/SY26_Enrollment-and-SchoolComposition_Final.xlsx": "WVDE · 2025–26 enrollment and school composition (XLSX)",
-  "https://static.k12.wv.us/zoomwv/data/SY25_GraduationRates_Final.xlsx": "WVDE · 2025 four-year graduation rates (XLSX)",
-  "https://civilrightsdata.ed.gov/assets/ocr/docs/2023-24-crdc-data.zip": "Federal CRDC · 2023–24 public data (ZIP)",
-  "https://www.districtfacts.com/wv/school/540075000594/": "DistrictFacts · John Marshall school record",
-  "https://nathanhollister.github.io/2027Grant-App-WVHEPC/source-access.html#cep-john-marshall": "WVDE · 2025–26 CEP extract, John Marshall",
-  "https://jmhs.mars.k12.wv.us/o/jmhs/page/counseling-department-staff": "John Marshall · counseling department",
-  "https://www.publicschoolreview.com/john-marshall-high-school-profile/26038": "Public School Review · John Marshall absence data",
-  "https://static.k12.wv.us/zoomwv/data/WV_PercentNeedy_Report.xlsx": "WVDE · direct certification report (XLSX)",
-  "https://www.districtfacts.com/wv/school/540045000269/": "DistrictFacts · Weir school record",
-  "https://nathanhollister.github.io/2027Grant-App-WVHEPC/source-access.html#cep-weir": "WVDE · 2025–26 CEP extract, Weir",
-  "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2463/Whs/ddaf650c-224b-4959-873f-2f7b7cf65233/2026-2027-STUDENT-HANDBOOK.pdf?disposition=inline": "Weir High · 2026–27 handbook (PDF)",
-  "https://www.publicschoolreview.com/weir-high-school-profile": "Public School Review · Weir absence data",
-  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540075000594": "NCES · John Marshall High School · 540075000594",
-  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540045000269": "NCES · Weir High School · 540045000269",
-  "https://www.wvhepc.edu/news/west-virginia-higher-education-policy-commission-awarded-3-million-to-help-first-generation-students-in-northern-panhandle-earn-credentials-after-high-school/": "WVHEPC · 2022 UBMS award announcement",
-  "https://www.wvhepc.edu/wvupwardbound/": "WVHEPC · Upward Bound Math and Science program",
-  "https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-math-and-science-program-84047m": "U.S. Education Department · Upward Bound Math and Science",
-  "https://www.govinfo.gov/content/pkg/FR-2022-04-19/html/2022-08295.htm": "Federal Register · FY 2022 UBMS notice",
-  "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-645/subpart-D/section-645.31": "eCFR · 34 CFR 645.31, selection criteria",
-  "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-645/subpart-D/section-645.32": "eCFR · 34 CFR 645.32, prior experience",
-  "https://zoomwv.k12.wv.us/Dashboard/dashboard/2056": "WVDE ZoomWV · headcount enrollment",
-  "https://wvde.us/data-school-improvement/education-data/how-make-zoomwv-data-requests": "WVDE · request ZoomWV data",
-  "https://www.wvhepc.edu/wp-content/uploads/2025/03/2025-Student-Affairs-Fact-Sheet.pdf#page=1": "WVHEPC · student affairs fact sheet (PDF), p. 1",
-  "https://simpler.grants.gov/opportunity/a435c009-780a-4097-b2f3-e46127926b5a": "Simpler.Grants.gov · FY 2027 regular UB opportunity",
-  "https://www.grants.gov/search-grants": "Grants.gov · opportunity search",
-  "https://wvde.us/media/9698/2026-west-virginia-accountability-assessment-resultspdf#page=6": "WVDE · 2026 accountability results (PDF), p. 6",
-  "https://wvde.us/media/9698/2026-west-virginia-accountability-assessment-resultspdf#page=7": "WVDE · 2026 accountability results (PDF), p. 7",
-  "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5692/Jmhs/5279a67f-bf4d-4305-9bea-d5889fd6b284/JMHS_Course_Catalog_2025-2026.pdf?disposition=inline#page=19": "John Marshall · 2025–26 course catalog (PDF), p. 19",
-  "https://whs.hancock.k12.wv.us/": "Weir High · school office",
-  "https://www.schoolcounselor.org/about-school-counseling/school-counselor-roles-ratios": "ASCA · school counselor staffing recommendation",
-  "https://wvde.us/data-school-improvement/accountability/west-virginia-accountability-system": "WVDE · accountability and Balanced Scorecard",
-  "https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/federal-trio-programs-current-year-low-income-levels": "Federal TRIO · low-income levels",
-  "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-645": "eCFR · 34 CFR Part 645, Upward Bound",
-  "https://trio.ed.gov/Home/UBDocs": "Federal TRIO · Upward Bound APR documentation",
-  "https://westliberty.edu/college-of-sciences/departments/degrees-offered/": "West Liberty · College of Sciences",
-  "https://westliberty.edu/academics/colleges-departments/college-of-sciences/physical-sciences-and-mathematics/": "West Liberty · physical sciences and mathematics",
-  "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200": "eCFR · 2 CFR Part 200, Uniform Guidance",
-  "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-645/subpart-E/section-645.40": "eCFR · 34 CFR 645.40, allowable costs",
-  "https://www.census.gov/data/datasets/2025/demo/saipe/2025-school-districts.html": "Census SAIPE · district estimates and methodology",
-  "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2463/Whs/f42a12fa-3b97-4e42-8497-b5806ebc1f71/2025-2026_updated_3.6.25.pdf?disposition=inline": "Weir · Hancock County 2025–26 programs of study (PDF)",
-  "https://fred.stlouisfed.org/release/tables?eid=397857&rid=330": "FRED · ACS high school attainment, age 25+",
-  "https://fred.stlouisfed.org/release/tables?eid=394536&rid=330": "FRED · ACS bachelor’s attainment, age 25+"
-};
-// Keep each local fallback and its original provider identifiable in the CSV preview.
-function describeSource(anchor, raw, heading, subject) {
-  const url = new URL(raw);
-  const address = raw.split('#')[0];
-  const label = sourceTitles[raw] || sourceTitles[address] || url.hostname.replace(/^www\./, '') + ' · ' + heading;
-  const place = anchor.getAttribute('href') || '';
-  const local = place.startsWith('source-access.html') || place.startsWith('census.html') || url.pathname.endsWith('source-access.html');
-  const text = label + (local ? ' (local)' : '');
-  anchor.textContent = text + (anchor.target === '_blank' ? ' ↗' : '');
-  anchor.title = (local ? 'Local record with original citation · ' : '') + label;
-  const context = [text, heading, subject].filter(t => t && !/^https?:/.test(t));
-  anchor.setAttribute('aria-label', Array.from(new Set(context)).join(' · '));
-}
-
-const names=Array.from(document.querySelectorAll("#file option"), option => option.value),sel=document.getElementById("file"),download=document.getElementById("download"),msg=document.getElementById("message"),result=document.getElementById("result");
-function parseCSV(t){let rows=[],row=[],field="",quoted=false;for(let i=0;i<t.length;i++){let c=t[i];if(c==='"'){if(quoted&&t[i+1]==='"'){field+='"';i++}else quoted=!quoted}else if(!quoted&&c===','){row.push(field);field=""}else if(!quoted&&(c==='\n'||c==='\r')){if(c==='\r'&&t[i+1]==='\n')i++;row.push(field);rows.push(row);row=[];field=""}else field+=c}if(field.length||row.length){row.push(field);rows.push(row)}return rows}
-let version=0;
-// Keep the original citation in each download and offer the local record in the preview.
-const accessLinks = {
-  "westliberty.edu/academics/colleges-departments/college-of-sciences/physical-sciences-and-mathematics/": "source-access.html#ref-108",
-  "westliberty.edu/college-of-sciences/departments/degrees-offered/": "source-access.html#ref-109",
-  "www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/federal-trio-programs-current-year-low-income-levels": "source-access.html#ref-158",
-  "www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-math-and-science-program-84047m": "source-access.html#ref-159",
-  "www.ed.gov/media/document/fy-2024-ubms-awards-109468.pdf": "source-access.html#awards",
-  "www.ed.gov/media/document/ubmsfinal2025-113012.pdf": "source-access.html#awards",
-  "www.publicschoolreview.com/john-marshall-high-school-profile/26038": "source-access.html#ref-175",
-  "www.publicschoolreview.com/weir-high-school-profile": "source-access.html#ref-176",
-  "nathanhollister.github.io/2027Grant-App-WVHEPC/source-access.html#cep-weir": "source-access.html#cep-weir",
-  "nathanhollister.github.io/2027Grant-App-WVHEPC/source-access.html#cep-john-marshall": "source-access.html#cep-john-marshall"
-};
-function sourceAccess(url) {
-  const key = url.host + url.pathname + url.search;
-  return accessLinks[key + url.hash] || accessLinks[key] || '';
-}
-async function load(){let f=sel.value;const request=++version;if(!names.includes(f))return;download.href="data/"+f;download.download=f;download.title='Download '+sel.selectedOptions[0].textContent;download.textContent='Download '+sel.selectedOptions[0].textContent.split(' (')[0]+' (CSV)';msg.textContent="Loading "+f+"…";result.replaceChildren();try{const r=await fetch("data/"+f+"?v=20270101-reports");if(!r.ok)throw Error("Unavailable");const rows=parseCSV(await r.text());if(request!==version)return;const table=document.createElement("table"),cap=document.createElement("caption");cap.textContent=f;table.append(cap);const thead=document.createElement("thead"),tbody=document.createElement("tbody");rows.forEach((row,i)=>{let tr=document.createElement("tr");row.forEach((val,j)=>{const cell=document.createElement(i===0||j===0?"th":"td");if(i===0)cell.scope="col";else if(j===0)cell.scope="row";if(/^https:\/\//.test(val)){const link=document.createElement("a");const topic=censusReference(new URL(val));const alt=sourceAccess(new URL(val));link.href=topic?"census.html#"+topic[0]:val;link.target="_blank";link.rel="noopener noreferrer";link.textContent=topic?topic[1]+" ↗":"Source ↗";if(alt){link.href=alt;link.textContent="Local record ↗";link.title="View the local entry and citation"}link.setAttribute("aria-describedby","new-tab-note");describeSource(link,val,rows[0][j],row[0]);cell.append(link)}else cell.textContent=val;tr.append(cell)});(i===0?thead:tbody).append(tr)});table.append(thead,tbody);result.append(table);msg.textContent=(rows.length-1)+" rows. Blank values are not verified or intentionally unfilled."}catch(e){if(request!==version)return;msg.textContent="Table preview unavailable. Use Download CSV."}}
-let initial=new URLSearchParams(location.search).get("file");if(names.includes(initial))sel.value=initial;sel.addEventListener("change",()=>{const url=new URL(location.href);url.searchParams.set("file",sel.value);history.replaceState(null,"",url);load()});load();
-</script><noscript><p>Download a research file to view the figures.</p><ul><li><a href="data/awards.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Federal awards (CSV)">Federal awards (awards.csv)</a></li><li><a href="data/county-context.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · County data (CSV)">County data (county-context.csv)</a></li><li><a href="data/school-need.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Complete school data (CSV)">Complete school data (school-need.csv)</a></li><li><a href="data/school-reference.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · School identifiers (CSV)">School identifiers (school-reference.csv)</a></li><li><a href="data/assessment.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Assessment (CSV)">Assessment (assessment.csv)</a></li><li><a href="data/stem-course-evidence.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · STEM coursework (CSV)">STEM coursework (stem-course-evidence.csv)</a></li><li><a href="data/district-outcomes.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · District outcomes (CSV)">District outcomes (district-outcomes.csv)</a></li><li><a href="data/college-going-2023-2025.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Current college-going (CSV)">Current college-going (college-going-2023-2025.csv)</a></li><li><a href="data/college-going-2019-2023.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Historical college-going (CSV)">Historical college-going (college-going-2019-2023.csv)</a></li><li><a href="data/need-evidence-register.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Need checklist (CSV)">Need checklist (need-evidence-register.csv)</a></li><li><a href="data/drafting-checklist.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Narrative checklist (CSV)">Narrative checklist (drafting-checklist.csv)</a></li><li><a href="data/objective-template.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Objectives &amp; PE template (CSV)">Objectives &amp; PE template (objective-template.csv)</a></li><li><a href="data/school-comparison.csv" download target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="Download · School comparison · enrollment, graduation, college-going and counselors (CSV)">School comparison with citations (CSV)</a></li><li><a href="data/school-verification.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download>Schools · attendance, enrollment, graduation and staffing (CSV)</a></li><li><a href="data/district-verification.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download>Districts · annual dropout, counselor ratios and chronic absence (CSV)</a></li><li><a href="data/source-register.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · Source catalogue (CSV)">Source catalogue (source-register.csv)</a></li><li><a href="data/acs-2020-2024.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · ACS income, poverty, education and access, 2020–24 (CSV)">ACS income, poverty, education and access, 2020–24</a></li><li><a href="data/saipe-2025-wv.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · West Virginia district poverty, 2025 (CSV)">West Virginia district poverty, 2025</a></li><li><a href="data/saipe-2024-wv.csv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" download title="Download · West Virginia district poverty, 2024 (CSV)">West Virginia district poverty, 2024</a></li></ul></noscript></main><footer><div>Independent planning resource for WVHEPC's two UBMS projects. <a href="https://www.wvhepc.edu/wvupwardbound/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="WVHEPC · Upward Bound Math and Science program">WVHEPC · Upward Bound Math and Science program</a> · <a href="source-access.html#ref-159" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="U.S. Education Department · Upward Bound Math and Science (local guide)">U.S. Education Department · Upward Bound Math and Science (local guide)</a> · <a href="https://statcounter.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note">Statcounter</a></div></footer><span class="sr-only" id="new-tab-note">Opens in a new tab</span>
+<section class="hero"><div class="hero-inner"><div><p class="eyebrow">West Virginia Higher Education Policy Commission · 84.047M</p><h1>Research table preview</h1><p>Choose a table, then open a source in a new tab to check the figures.</p></div></div></section>
+<main id="main">
+<section class="card research-preview">
+<label for="file">Research table</label>
+<select id="file" aria-controls="preview"><option value="awards">Federal awards</option>
+<option value="county-context">County data</option>
+<option value="school-need">Complete school data</option>
+<option value="school-reference">School identifiers</option>
+<option value="assessment">Assessment</option>
+<option value="stem-course-evidence">STEM coursework</option>
+<option value="district-outcomes">District outcomes</option>
+<option value="college-going-2023-2025">Current college-going</option>
+<option value="college-going-2019-2023">Historical college-going</option>
+<option value="need-evidence-register">Need checklist</option>
+<option value="drafting-checklist">Narrative checklist</option>
+<option value="objective-template">Objectives &amp; PE template</option>
+<option value="school-comparison">School comparison · enrollment, graduation, college-going and counselors</option>
+<option value="school-verification">Schools · attendance, enrollment, graduation and staffing</option>
+<option value="district-verification">Districts · annual dropout, counselor ratios and chronic absence</option>
+<option value="source-register">Source catalogue</option>
+<option value="acs-2020-2024">ACS income, poverty, education and access, 2020–24</option>
+<option value="saipe-2025-wv">West Virginia district poverty, 2025</option>
+<option value="saipe-2024-wv">West Virginia district poverty, 2024</option></select>
+<h2 id="table-title">Research tables</h2>
+<p id="file-info" role="status" aria-live="polite">Choose a research table to review.</p>
+<details id="publisher-list" hidden><summary>Publisher links</summary><p>For a blocked link, copy the address and open it directly in your browser.</p><p id="copy-status" role="status"></p><ul tabindex="0" aria-label="Publisher links"></ul></details>
+<div id="preview" class="table-wrap" tabindex="0" role="region" aria-labelledby="table-title"></div>
+<noscript><p>Turn on JavaScript for table previews or use the <a href="sources.html">source catalog</a>.</p></noscript>
+<p>Public data snapshot · January 1, 2027. Verify figures with the publisher. Blank cells do not mean zero.</p><p><a href="sources.html">Source catalog</a> · <a href="census.html">Census tables</a> · <a href="data.html">Needs data</a></p>
+</section></main><footer><div>Independent planning resource for WVHEPC's two UBMS projects. <a href="https://www.wvhepc.edu/wvupwardbound/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="WVHEPC · Upward Bound Math and Science program" referrerpolicy="no-referrer">WVHEPC · Upward Bound Math and Science program</a> · <a href="https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-math-and-science-program-84047m" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" title="U.S. Education Department · Upward Bound Math and Science" aria-label="U.S. Education Department · Upward Bound Math and Science · U.S. Education Department · Upward Bound Math and Science" referrerpolicy="no-referrer">U.S. Education Department · Upward Bound Math and Science</a> · <a href="https://statcounter.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" referrerpolicy="no-referrer">Statcounter</a></div></footer><span class="sr-only" id="new-tab-note">Opens in a new tab</span>
 <!-- Default Statcounter code for 2027 WVHEPC 2027 Grant App
 https://nathanhollister.github.io/2027Grant-App-WVHEPC -->
 <script type="text/javascript">
@@ -160,14 +38,7 @@ var sc_project=13384254;
 var sc_invisible=1;
 var sc_security="ae08ebe5";
 </script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank" rel="noopener noreferrer"><img
-class="statcounter"
-src="https://c.statcounter.com/13384254/0/ae08ebe5/1/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+<noscript><div class="statcounter"><a title="Web Analytics" href="https://statcounter.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-note" referrerpolicy="no-referrer"><img class="statcounter" src="https://c.statcounter.com/13384254/0/ae08ebe5/1/" alt="Web Analytics" referrerpolicy="no-referrer-when-downgrade"></a></div></noscript>
 <!-- End of Statcounter Code -->
 </body></html>
